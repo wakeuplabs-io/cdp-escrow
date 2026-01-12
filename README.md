@@ -221,6 +221,8 @@ This project serves as a foundation for building CDP-powered applications. Key a
 ## 📚 Resources
 
 - [Live Demo](https://cdp-escrow.wakeuplabs.link/)
+- [Marketing Video](https://x.com/wakeuplabs/status/1975660758915858856) (A video showcasing the app)
+- [Technical Video](https://x.com/wakeuplabs/status/1979273504169300080) (Walkthrough of the technical decisions and open-source repo)
 - [CDP Documentation](https://docs.cdp.coinbase.com/)
 - [Base Network](https://base.org/)
 - [Hardhat Documentation](https://hardhat.org/)
